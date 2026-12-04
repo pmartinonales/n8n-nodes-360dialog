@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+- Deprecated. The node moved to [`@360dialog/n8n-nodes-360dialog`](https://www.npmjs.com/package/@360dialog/n8n-nodes-360dialog) ([360Dialog-berlin/n8n-nodes](https://github.com/360Dialog-berlin/n8n-nodes)). Added a deprecation notice to the README; no code changes.
+
 ## 0.3.0
 
 - Fixed the codex `node` field prefix in both node JSON files to match the npm package name (`@pmartino/n8n-nodes-360dialog.*`), required for n8n Cloud verification.

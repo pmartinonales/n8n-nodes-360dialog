@@ -1,5 +1,12 @@
 # n8n-nodes-360dialog
 
+> ⚠️ **This package is deprecated and this repository is archived.** The node has moved to the official 360dialog package:
+>
+> - **npm:** [`@360dialog/n8n-nodes-360dialog`](https://www.npmjs.com/package/@360dialog/n8n-nodes-360dialog)
+> - **GitHub:** [360Dialog-berlin/n8n-nodes](https://github.com/360Dialog-berlin/n8n-nodes)
+>
+> `@pmartino/n8n-nodes-360dialog` gets no further updates. To switch, uninstall it in n8n (**Settings → Community Nodes**), install `@360dialog/n8n-nodes-360dialog`, and re-select the 360dialog nodes and credentials in your workflows.
+
 This is an n8n community node for the [360dialog](https://www.360dialog.com/) WhatsApp Business Messaging API. It lets you send WhatsApp messages from your workflows and trigger workflows when WhatsApp messages arrive.
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/reference/license/) workflow automation platform.
